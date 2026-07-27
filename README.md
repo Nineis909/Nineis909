@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🔭 I’m currently working on *Mors somnia*.
+- 🌱 I’m currently learning about cybersecurity on Coursera.
+- 😄 I go by he/him.
+- ⚡ Fun fact: 909 is a very good song.
